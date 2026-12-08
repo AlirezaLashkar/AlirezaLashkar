@@ -16,7 +16,7 @@
 ## 🚀 Highlighted Projects:
 
 - 🧪 **[Syk-QSAR-RL-Interpretability](https://github.com/AlirezaLashkar/Syk-QSAR-RL-Interpretability)** — Stacking QSAR (`R² = 0.780`), RL molecular generation & SHAP/RDKit activity-cliff discovery across `3,176` ChEMBL Syk inhibitors
-- 🧠 **[Deep-Learning-Sharif-Fall-2026](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Fall-2026)** — Sharif DL flagship builds: QLoRA, GSM8K reasoning, DDPM/CFG, SimCLR SSL, CLIP-LoRA + FAISS & Stable Diffusion editing
+- 🧠 **[Deep-Learning-Sharif-Winter-2026](https://github.com/AlirezaLashkar/Deep-Learning-Sharif-Winter-2026)** — Sharif DL flagship builds: QLoRA, GSM8K reasoning, DDPM/CFG, SimCLR SSL, CLIP-LoRA + FAISS & Stable Diffusion editing
 - 🌊 **[DeepUnderwaterDetection](https://github.com/AlirezaLashkar/DeepUnderwaterDetection)** — Two-stage Faster R-CNN built from scratch in pure PyTorch (GIoU matching, bilinear RoI Align & custom NMS)
 - 🧬 **[Ecoli_OriTer_Analysis](https://github.com/AlirezaLashkar/Ecoli_OriTer_Analysis)** — Computational genomics pipeline detecting *E. coli* K-12 *Ori* & *Ter* via GC/AT skew and cumulative nucleotide densities
 - 🩺 **[Research Manuscripts & Systems](https://alirezalashkar.github.io/#research)** — Single-cell `scRNA-seq` low-variance PCs, Dual-Encoder `MedSAM` polyp segmentation & local Llama 3 pipelines
